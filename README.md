@@ -2,6 +2,10 @@
 
 Java • Sockets • Concurrency • Maven • Docker • SLF4J
 
+![Java](https://img.shields.io/badge/Java-17-blue)
+![Build](https://img.shields.io/badge/Build-Maven-orange)
+![Docker](https://img.shields.io/badge/Docker-Ready-blue)
+
 A multi-threaded TCP chat server built in pure Java using sockets and concurrency utilities.  
 The project demonstrates thread-safe client handling, rate limiting, heartbeat monitoring, and Docker-based deployment.
 
